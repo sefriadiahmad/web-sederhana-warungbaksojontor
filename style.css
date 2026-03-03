@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #d32f2f; /* Merah khas bakso pedas */
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header p {
+    font-style: italic;
+    margin-top: 0.5rem;
+}
+
+/* Navigasi - Menggunakan Flexbox */
+nav {
+    background-color: #333;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+}
+
+nav ul li {
+    margin: 0 1rem;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #ffb300;
+    
+}
+
+/* Main Content - Menggunakan Flexbox */
+.main-content {
+    display: flex;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    gap: 2rem; /* Jarak antara article dan aside */
+}
+
+/* Article */
+article {
+    flex: 3; /* Mengambil ruang 3 bagian */
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+article h2 {
+    color: #d32f2f;
+    margin-bottom: 1rem;
+}
+
+.menu-list {
+    margin-top: 2rem;
+}
+
+.menu-list h3 {
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+.menu-list img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.testimoni {
+    margin-top: 2rem;
+    color: #d32f2f;
+}
+
+span {
+    color: #0004ff;
+    font-weight: bold;
+}
+
+.contact-info {
+    margin-top: 2rem;
+}
+
+.contact-info a {
+    color: #2f00ff;
+    text-decoration: none;
+}
+
+/* Aside */
+aside {
+    flex: 1; /* Mengambil ruang 1 bagian */
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    height: fit-content;
+}
+
+aside h2 {
+    color: #d32f2f;
+    margin-bottom: 1rem;
+}
+
+aside h3 {
+    margin-top: 1rem;
+    color: #444;
+}
+
+aside .profile-pic {
+    width: 100%;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    border: 3px solid #d32f2f;
+}
+
+aside ul {
+    margin-left: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Media Query untuk Responsivitas (Mobile View) */
+@media (max-width: 768px) {
+    /* Mengubah arah flex menjadi vertikal (kolom) di layar kecil */
+    .main-content {
+        flex-direction: column;
+    }
+    
+    /* Menumpuk menu navigasi jika diperlukan */
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin-bottom: 0.5rem;
+    }
+}
